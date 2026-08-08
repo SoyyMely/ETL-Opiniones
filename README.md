@@ -104,4 +104,4 @@ Durante el desarrollo se identificaron y manejaron los siguientes problemas en l
 
 ## Autor
 
-[Tu nombre] — Proyecto para [nombre de la materia/institución]
+Lismel Gómez — ¡SoyyMely
