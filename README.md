@@ -104,4 +104,4 @@ Durante el desarrollo se identificaron y manejaron los siguientes problemas en l
 
 ## Autor
 
-Lismel Gómez — ¡SoyyMely
+Lismel Gómez — SoyyMely
