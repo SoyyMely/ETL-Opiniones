@@ -1,0 +1,6 @@
+pandas
+sqlalchemy
+pyodbc
+requests
+python-dotenv
+flask
